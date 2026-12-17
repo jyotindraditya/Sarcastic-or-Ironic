@@ -259,9 +259,7 @@ Potential directions for further research include:
 
 ## Authors
 
-- [First Author](#) 
-- [Second Author](#)
-- Pragya
+- Jyotindraditya Rai(me) 
 
 ## License
 
